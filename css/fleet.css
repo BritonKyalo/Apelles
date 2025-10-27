@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(165, 165, 160);
+  font-family: "Poppins", sans-serif;
+  font-weight: bolder;
+  scroll-behavior: smooth;
+}
+.content {
+  width: 85%;
+  margin: 0 auto;
+}
+nav {
+  margin-bottom: 1em;
+  padding: 0.75em;
+}
+nav ul > li {
+  margin-left: 1.5em;
+}
+.nav-item a {
+  transition: all linear 300ms;
+}
+.nav-item a:hover {
+  color: #fc3f1e;
+  font-weight: 2em;
+  text-transform: uppercase;
+  text-underline-offset: 0.45em;
+  text-decoration: underline;
+  border-bottom: 3px;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 310px));
+  gap: 1em;
+  margin-top: 2em;
+}
+.services .car {
+  text-align: center;
+  padding: 0.5em;
+  border-radius: 1em;
+  background-color: #fff;
+  margin: 0;
+}
+
+.services .car .car-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+}
+.services .car .car-image img {
+  border-radius: 0.7em;
+  height: 100%;
+  width: 100%;
+}
+.services .car-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.5em;
+}
+.car-details > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.car-details p {
+  margin: 0;
+}
+.services h4 {
+  margin-bottom: 0.5em;
+}
+.services .options {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.services .button {
+  width: 100%;
+  background-color: #474fa0;
+  margin: 0;
+  transition: all linear 300ms;
+}
+.services .button a {
+  margin: 0;
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  outline: none;
+}
+
+.button:hover {
+  background-color: #f34527;
+}
+.button a {
+  color: #fff;
+}
+.btn-form button {
+  border: 0;
+  outline: 0;
+  color: #fff;
+}
+.addBtn {
+  background-color: rgb(53, 97, 53);
+}
+.removeBtn {
+  background-color: #f34527;
+}
+.deleteBtn {
+  background-color: rgb(150, 21, 21);
+}
+.addBtn:hover,
+.removeBtn:hover,
+.deleteBtn:hover {
+  font-weight: bolder;
+  cursor: pointer;
+}
+.form {
+  color: rgb(224, 217, 217);
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(165, 165, 160);
+}
+.modal-content,
+.modal-body,
+.card {
+  background-color: rgb(165, 165, 160);
+  color: black;
+}
+.form .description {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.7em;
+}
+.charges {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1em;
+}
+.button button {
+  width: 100%;
+  background-color: #474fa0;
+  margin: 0;
+  transition: all linear 300ms;
+  border: none;
+}
+.button button:hover {
+  background-color: #f34527;
+}
+
+@media screen and (max-width: 1300px) {
+  .services {
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 1050px) {
+  .content {
+    width: 95%;
+  }
+  .services {
+    grid-template-columns: repeat(auto-fit, minmax(245px, 300px));
+  }
+  .contact-platforms {
+    flex-direction: row;
+  }
+}
+
+@media screen and (max-width: 920px) {
+  .services {
+    grid-template-columns: repeat(auto-fit, minmax(245px, 350px));
+    justify-content: center;
+  }
+  .contact-platforms {
+    flex-direction: row;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .content {
+    width: 95%;
+  }
+  .services {
+    grid-template-columns: repeat(auto-fit, minmax(245px, 350px));
+    justify-content: center;
+  }
+
+  .contact-platforms {
+    flex-direction: row;
+  }
+}
